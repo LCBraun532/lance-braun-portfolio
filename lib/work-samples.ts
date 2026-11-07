@@ -53,12 +53,12 @@ export const workSamples: WorkSample[] = [
     links: [
       {
         label: "View Case Study",
-        href: "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/case-studies/peoples-bank-case-study.pdf",
+        href: "https://g.tlcdn.com/gen/ced623f3306d4cffadcb06c54874ad35.pdf",
       },
     ],
     coverImage: {
       src: "https://g.tlcdn.com/view/698135dd797549c2b787ef6d126c57b0.png",
-      href: "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/case-studies/peoples-bank-case-study.pdf",
+      href: "https://g.tlcdn.com/gen/ced623f3306d4cffadcb06c54874ad35.pdf",
       alt: "First page of the Fiserv case study “PeoplesBank: Developing Successful Growth Strategies Based on Market Insights.”",
     },
   },
@@ -77,7 +77,7 @@ export const workSamples: WorkSample[] = [
     links: [
       {
         label: "Read POV Paper",
-        href: "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/point-of-view-papers/The_Growth_of_Digital_Banking_POV_Paper_0121.pdf",
+        href: "https://g.tlcdn.com/gen/bf90f09c045d453f9e3f1e5f81c66e27.pdf",
       },
     ],
   },
