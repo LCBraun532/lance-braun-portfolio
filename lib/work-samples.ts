@@ -9,6 +9,7 @@ export type WorkSample = {
   audioSamples?: { label: string; url: string; duration: string }[];
   companyLogos?: string[];
   diagram?: { src: string; alt: string; href: string };
+  coverImage?: { src: string; alt: string; href: string };
 };
 
 export const workSamples: WorkSample[] = [
@@ -55,6 +56,11 @@ export const workSamples: WorkSample[] = [
         href: "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/case-studies/peoples-bank-case-study.pdf",
       },
     ],
+    coverImage: {
+      src: "https://g.tlcdn.com/view/698135dd797549c2b787ef6d126c57b0.png",
+      href: "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/case-studies/peoples-bank-case-study.pdf",
+      alt: "First page of the Fiserv case study “PeoplesBank: Developing Successful Growth Strategies Based on Market Insights.”",
+    },
   },
   {
     category: "Point of View",
