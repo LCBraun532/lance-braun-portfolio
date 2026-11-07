@@ -89,6 +89,23 @@ export function WorkSamplesGrid() {
               </a>
             )}
 
+            {w.coverImage && (
+              <a
+                href={w.coverImage.href}
+                target="_blank"
+                rel="noreferrer"
+                className="block mb-6 mx-auto w-full max-w-[240px] rounded-md overflow-hidden border border-hairline shadow-sm"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={w.coverImage.src}
+                  alt={w.coverImage.alt}
+                  loading="lazy"
+                  className="w-full h-auto block"
+                />
+              </a>
+            )}
+
             {w.audioSamples && w.audioSamples.length > 0 && (
               <div className="space-y-4 mb-6 pt-4 border-t border-hairline">
                 {w.audioSamples.map((a) => (
