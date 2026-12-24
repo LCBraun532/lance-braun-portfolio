@@ -254,7 +254,7 @@ export default function Home() {
             The Work
           </p>
           <h2 className="font-display text-3xl md:text-5xl leading-tight max-w-2xl mb-4">
-            Seven roles. Real editorial systems.
+            Eight roles. Real editorial systems.
           </h2>
           <p className="text-ink/60 max-w-2xl mb-12">
             Every engagement below is a content operation I owned end-to-end.

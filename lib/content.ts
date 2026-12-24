@@ -1,4 +1,5 @@
 export const companies = [
+  "Huge",
   "FICO",
   "Fiserv",
   "Quad Graphics",
@@ -167,6 +168,26 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     number: "01",
+    company: "Huge, Inc. (for PepsiCo)",
+    title: "PepsiCo Global Brand Sites: Unified Sitecore XP Migration",
+    tags: ["Nov 2026 – Present", "Contract", "Enterprise CMS Migration"],
+    role: "Senior Digital Production Manager (Contract)",
+    challenge:
+      "Huge, Inc. is consolidating PepsiCo's global brand web presence. 28 global brand websites, built on legacy Sitecore versions and WordPress, are moving into a single unified Sitecore XP platform. Each brand's voice, standards and consistency has to survive the move.",
+    built: [
+      "Content migration across multiple global brands and markets, keeping page content, assets and metadata accurate through the move to the new platform",
+      "Pages built on Sitecore XP's component architecture",
+      "Quality checks on migrated content to support on-time, launch-ready delivery",
+    ],
+    did: "As a member of a five-person content team, I manage content migration across multiple global brands and markets. I build pages on Sitecore XP's component architecture while protecting each brand's voice and standards. I run quality checks on migrated content so it's launch-ready on schedule.",
+    results: [
+      { value: "28 → 1", label: "Global brand websites consolidating onto one platform" },
+      { value: "5", label: "Person content team" },
+      { value: "Sitecore XP", label: "Unified platform for every brand site" },
+    ],
+  },
+  {
+    number: "02",
     company: "Fair Isaac Corporation (FICO)",
     title: "Full-Funnel Content Strategy for Scores B2B & Software",
     tags: ["Jan 2022 – Nov 2025", "Enterprise SaaS", "Risk & Compliance"],
@@ -187,7 +208,7 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    number: "02",
+    number: "03",
     company: "Fiserv",
     title: "Content Strategy for Banking, Lending & Financial Services",
     tags: ["Nov 2019 – Oct 2021", "Fintech", "Field Enablement"],
@@ -208,7 +229,7 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    number: "03",
+    number: "04",
     company: "Quad Graphics",
     title: "The BetterWays Thought-Leadership Platform",
     tags: ["Mar 2017 – Mar 2019", "High-Volume Content", "PPC & Narrative"],
@@ -229,7 +250,7 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    number: "04",
+    number: "05",
     company: "Kenall Lighting",
     title: "Product Launch Content & Website Redesign",
     tags: ["Aug 2015 – Aug 2016", "B2B Manufacturing", "UX & SEO"],
@@ -250,7 +271,7 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    number: "05",
+    number: "06",
     company: "GE Healthcare",
     title: "Biomedical Education Content Platform",
     tags: ["Aug 2014 – Jul 2015", "Contract", "Clinical & Technical"],
@@ -271,7 +292,7 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    number: "06",
+    number: "07",
     company: "Ellsworth Adhesives",
     title: "Global Web Content Operations, 22 Sites",
     tags: ["Oct 2009 – May 2014", "Global B2B", "Distributor Network"],
@@ -293,7 +314,7 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    number: "07",
+    number: "08",
     company: "Ellsworth Adhesives",
     title: "Enterprise Website Migration: Northwoods Titan to Ektron",
     tags: ["CMS Migration", "Vendor & Hosting Selection", "SEO Architecture"],
