@@ -181,9 +181,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     did: "As a member of a five-person content team, I manage content migration across multiple global brands and markets. I build pages on Sitecore XP's component architecture while protecting each brand's voice and standards. I run quality checks on migrated content so it's launch-ready on schedule.",
     results: [
-      { value: "28 → 1", label: "Global brand websites consolidating onto one platform" },
-      { value: "5", label: "Person content team" },
-      { value: "Sitecore XP", label: "Unified platform for every brand site" },
+      { value: "28 → 1", label: "Disparate global sites migrated into one global site on Sitecore XP" },
     ],
   },
   {
